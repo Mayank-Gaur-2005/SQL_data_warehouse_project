@@ -103,5 +103,3 @@ Through this project, I gained practical experience in building a SQL-based data
 
 This project was developed as a hands-on learning project inspired by the Data Warehouse project tutorial by Data with Baraa.
 
-
-GitHub: https://github.com/Mayank-Gaur-2005
