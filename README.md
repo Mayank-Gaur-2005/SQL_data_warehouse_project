@@ -81,15 +81,20 @@ The Gold layer consists of the following views:
 ## Project Workflow
 
 CRM & ERP Source Systems
+
         ↓
 CSV Files
         ↓
+
 Bronze Layer (Data Ingestion)
         ↓
+
 Silver Layer (Data Transformation)
         ↓
+
 Gold Layer (Data Modeling)
         ↓
+
 Reporting and Analytics
 
 ## Key Learnings
