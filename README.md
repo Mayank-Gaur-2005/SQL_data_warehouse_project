@@ -81,7 +81,6 @@ The Gold layer consists of the following views:
 ## Project Workflow
 
 CRM & ERP Source Systems
-
         ↓
 CSV Files
         
